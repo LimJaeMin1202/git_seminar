@@ -1,6 +1,6 @@
-# Release Checklist
+i# Release Checklist
 
 - release owner: TBD
-- customer notice: draft login notice
+- customer notice: typo fixed on main
 - hotfix status: none
 - release owner: Minsol Hwang
