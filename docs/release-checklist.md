@@ -3,3 +3,4 @@
 - release owner: TBD
 - customer notice: draft
 - hotfix status: none
+- release owner: Minsol Hwang
